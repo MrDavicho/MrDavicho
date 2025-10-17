@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**MrDavicho/MrDavicho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My username is MrDavicho, I'm from Ecuador.
 
-Here are some ideas to get you started:
+🔭 I’m currently working on personal projects focused on learning Databases and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 I’m currently learning SQL Server, Python, Machine Learning, and R.
+
+👯 I’m looking to collaborate on data analysis projects and any other interesting initiatives.
+
+🤔 I’m looking for help with programming logic and machine learning models.
+
+💬 Ask me about basic R, Python, or SQL — I’m still learning but enjoy sharing what I know.
+
+📫 How to reach me: LinkedIn.
+
+⚡ Fun fact: I like working while listening to music.
